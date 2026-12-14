@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lumière Jewels — Premium handcrafted jewellery for the modern woman. Rings, necklaces, earrings & bracelets." />
+  <title>Lumière Jewels — Premium Handcrafted Jewellery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== ANNOUNCEMENT BAR ========== -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span><i class="fas fa-truck"></i> Free Shipping on Orders Over $150</span>
+      <span class="hide-mobile"><i class="fas fa-gem"></i> New Holiday Collection — Up to 30% Off</span>
+      <span class="hide-mobile"><i class="fas fa-gift"></i> Complimentary Gift Wrapping</span>
+    </div>
+  </div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <a href="#home" class="logo" data-route="home">
+        <span class="logo-text">Lumière</span>
+        <span class="logo-sub">JEWELS</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#home" data-route="home">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#shop" data-route="shop">Shop <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#shop" data-route="shop" data-filter="all">All Jewellery</a></li>
+              <li><a href="#shop" data-route="shop" data-filter="rings">Rings</a></li>
+              <li><a href="#shop" data-route="shop" data-filter="necklaces">Necklaces</a></li>
+              <li><a href="#shop" data-route="shop" data-filter="earrings">Earrings</a></li>
+              <li><a href="#shop" data-route="shop" data-filter="bracelets">Bracelets</a></li>
+              <li><a href="#shop" data-route="shop" data-filter="pendants">Pendants</a></li>
+            </ul>
+          </li>
+          <li><a href="#collections" data-route="collections">Collections</a></li>
+          <li><a href="#about" data-route="about">About</a></li>
+          <li><a href="#contact" data-route="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search">
+          <i class="fas fa-search"></i>
+        </button>
+        <a href="#account" class="icon-btn hide-mobile" data-route="account" aria-label="Account">
+          <i class="far fa-user"></i>
+        </a>
+        <a href="#wishlist" class="icon-btn" data-route="wishlist" aria-label="Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </a>
+        <a href="#cart" class="icon-btn" data-route="cart" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="container search-inner">
+        <input type="text" id="searchInput" placeholder="Search for rings, necklaces, earrings..." autocomplete="off" />
+        <button class="search-close" id="searchClose" aria-label="Close search">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="search-results container" id="searchResults"></div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="mainContent">
+
+    <!-- ===== HOME PAGE ===== -->
+    <section class="page" id="page-home">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+          <span class="hero-tag">New Holiday Collection 2026</span>
+          <h1 class="hero-title">Timeless Elegance,<br/><em>Crafted for You</em></h1>
+          <p class="hero-sub">Discover handcrafted jewellery made with ethically sourced diamonds and 18K gold — designed to be cherished for generations.</p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-primary" data-route="shop">Shop Collection <i class="fas fa-arrow-right"></i></a>
+            <a href="#collections" class="btn btn-ghost" data-route="collections">Explore Stories</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Tiles -->
+      <section class="section categories-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Shop by Category</span>
+            <h2 class="section-title">Find Your Signature Piece</h2>
+          </div>
+          <div class="category-grid">
+            <a href="#shop" class="category-tile" data-route="shop" data-filter="rings">
+              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80" alt="Rings" loading="lazy"/>
+              <div class="tile-overlay">
+                <h3>Rings</h3>
+                <span>Shop Now <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </a>
+            <a href="#shop" class="category-tile" data-route="shop" data-filter="necklaces">
+              <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=600&q=80" alt="Necklaces" loading="lazy"/>
+              <div class="tile-overlay">
+                <h3>Necklaces</h3>
+                <span>Shop Now <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </a>
+            <a href="#shop" class="category-tile" data-route="shop" data-filter="earrings">
+              <img src="https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?w=600&q=80" alt="Earrings" loading="lazy"/>
+              <div class="tile-overlay">
+                <h3>Earrings</h3>
+                <span>Shop Now <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </a>
+            <a href="#shop" class="category-tile" data-route="shop" data-filter="bracelets">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80" alt="Bracelets" loading="lazy"/>
+              <div class="tile-overlay">
+                <h3>Bracelets</h3>
+                <span>Shop Now <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers -->
+      <section class="section products-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Most Loved</span>
+            <h2 class="section-title">Best Sellers</h2>
+          </div>
+          <div class="product-grid" id="bestSellersGrid"></div>
+          <div class="section-foot">
+            <a href="#shop" class="btn btn-outline" data-route="shop">View All Products</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promo Banner -->
+      <section class="promo-banner">
+        <div class="container promo-inner">
+          <div class="promo-text">
+            <span class="eyebrow light">Limited Edition</span>
+            <h2>The Aurora Collection</h2>
+            <p>Hand-set diamonds on 18K rose gold — inspired by the first light of dawn. Save up to 30% this season.</p>
+            <a href="#shop" class="btn btn-primary" data-route="shop" data-filter="necklaces">Shop the Collection</a>
+          </div>
+          <div class="promo-image">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&q=80" alt="Aurora Collection" loading="lazy"/>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals -->
+      <section class="section products-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Fresh In</span>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <div class="product-grid" id="newArrivalsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section class="section why-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">The Lumière Promise</span>
+            <h2 class="section-title">Why Choose Us</h2>
+          </div>
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-gem"></i></div>
+              <h3>Ethically Sourced</h3>
+              <p>Every diamond is conflict-free and certified. We work only with trusted, responsible suppliers.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-hands"></i></div>
+              <h3>Handcrafted</h3>
+              <p>Each piece is meticulously crafted by master artisans with over 30 years of experience.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+              <h3>Lifetime Warranty</h3>
+              <p>Enjoy complimentary cleaning, polishing, and repairs for the lifetime of your jewellery.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-gift"></i></div>
+              <h3>Beautiful Packaging</h3>
+              <p>Every order arrives in our signature blush box, ready to gift — with a handwritten note.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Loved by Thousands</span>
+            <h2 class="section-title">What Our Clients Say</h2>
+          </div>
+          <div class="testimonial-grid">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"The engagement ring exceeded every expectation. The craftsmanship is breathtaking and my fiancée cries happy tears every time she looks at it."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">E</div>
+                <div>
+                  <strong>Emily R.</strong>
+                  <span>Verified Buyer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"I've purchased three pieces from Lumière and each one is more beautiful than the last. The packaging alone feels like opening a treasure."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">S</div>
+                <div>
+                  <strong>Sophia M.</strong>
+                  <span>Verified Buyer</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Customer service is impeccable. They helped me design a custom necklace for my mother's 60th birthday — she hasn't taken it off since."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">A</div>
+                <div>
+                  <strong>Ava L.</strong>
+                  <span>Verified Buyer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="section newsletter-section">
+        <div class="container newsletter-inner">
+          <div class="newsletter-text">
+            <h2>Join the Lumière Circle</h2>
+            <p>Be the first to know about new collections, private sales, and exclusive events.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- ===== SHOP PAGE ===== -->
+    <section class="page" id="page-shop">
+      <div class="page-header">
+        <div class="container">
+          <h1>Our Collection</h1>
+          <p>Every piece tells a story of timeless beauty</p>
+        </div>
+      </div>
+      <div class="container shop-layout">
+        <aside class="shop-filters">
+          <h3>Filter</h3>
+          <div class="filter-group">
+            <h4>Category</h4>
+            <label><input type="radio" name="category" value="all" checked/> All</label>
+            <label><input type="radio" name="category" value="rings"/> Rings</label>
+            <label><input type="radio" name="category" value="necklaces"/> Necklaces</label>
+            <label><input type="radio" name="category" value="earrings"/> Earrings</label>
+            <label><input type="radio" name="category" value="bracelets"/> Bracelets</label>
+            <label><input type="radio" name="category" value="pendants"/> Pendants</label>
+          </div>
+          <div class="filter-group">
+            <h4>Price Range</h4>
+            <label><input type="radio" name="price" value="all" checked/> All Prices</label>
+            <label><input type="radio" name="price" value="0-100"/> Under $100</label>
+            <label><input type="radio" name="price" value="100-300"/> $100 – $300</label>
+            <label><input type="radio" name="price" value="300-600"/> $300 – $600</label>
+            <label><input type="radio" name="price" value="600-99999"/> Over $600</label>
+          </div>
+          <button class="btn btn-outline btn-block" id="clearFilters">Clear Filters</button>
+        </aside>
+
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <span id="productCount">0 products</span>
+            <select id="sortSelect">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name">Name: A to Z</option>
+              <option value="newest">Newest</option>
+            </select>
+          </div>
+          <div class="product-grid" id="shopGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT DETAIL PAGE ===== -->
+    <section class="page" id="page-product">
+      <div class="container product-detail" id="productDetail"></div>
+    </section>
+
+    <!-- ===== COLLECTIONS PAGE ===== -->
+    <section class="page" id="page-collections">
+      <div class="page-header">
+        <div class="container">
+          <h1>Our Collections</h1>
+          <p>Curated stories in gold, diamonds, and love</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="collections-grid">
+          <a class="collection-card large" href="#shop" data-route="shop" data-filter="rings">
+            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=900&q=80" alt="Eternity" loading="lazy"/>
+            <div class="collection-info">
+              <span>The Eternity Edit</span>
+              <h3>Rings</h3>
+              <p>Shop Collection →</p>
+            </div>
+          </a>
+          <a class="collection-card" href="#shop" data-route="shop" data-filter="necklaces">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80" alt="Aurora" loading="lazy"/>
+            <div class="collection-info">
+              <span>The Aurora Edit</span>
+              <h3>Necklaces</h3>
+              <p>Shop Collection →</p>
+            </div>
+          </a>
+          <a class="collection-card" href="#shop" data-route="shop" data-filter="earrings">
+            <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&q=80" alt="Celestial" loading="lazy"/>
+            <div class="collection-info">
+              <span>The Celestial Edit</span>
+              <h3>Earrings</h3>
+              <p>Shop Collection →</p>
+            </div>
+          </a>
+          <a class="collection-card" href="#shop" data-route="shop" data-filter="bracelets">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Blossom" loading="lazy"/>
+            <div class="collection-info">
+              <span>The Blossom Edit</span>
+              <h3>Bracelets</h3>
+              <p>Shop Collection →</p>
+            </div>
+          </a>
+          <a class="collection-card wide" href="#shop" data-route="shop" data-filter="pendants">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14988c0?w=1200&q=80" alt="Heritage" loading="lazy"/>
+            <div class="collection-info">
+              <span>The Heritage Edit</span>
+              <h3>Pendants & Charms</h3>
+              <p>Shop Collection →</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT PAGE ===== -->
+    <section class="page" id="page-about">
+      <div class="page-header">
+        <div class="container">
+          <h1>Our Story</h1>
+          <p>A legacy of light, love, and craftsmanship</p>
+        </div>
+      </div>
+      <div class="container about-content">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&q=80" alt="Our atelier" loading="lazy"/>
+          </div>
+          <div class="about-text">
+            <span class="eyebrow">Since 1987</span>
+            <h2>Crafted with Heart</h2>
+            <p>Lumière Jewels was born from a simple belief: that jewellery should be as unique as the woman who wears it. Founded in a small Parisian atelier, we've spent nearly four decades perfecting the art of handcrafted luxury.</p>
+            <p>Today, our team of master artisans continues to shape each piece by hand — from the first sketch to the final polish. We source only ethically mined diamonds and recycled 18K gold, because true beauty should never come at the cost of our planet or its people.</p>
+            <p>Every Lumière piece is designed to be worn, loved, and passed down — a quiet heirloom for the next generation.</p>
+            <div class="about-stats">
+              <div><strong>38+</strong><span>Years of Craft</span></div>
+              <div><strong>50k+</strong><span>Happy Clients</span></div>
+              <div><strong>100%</strong><span>Ethically Sourced</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT PAGE ===== -->
+    <section class="page" id="page-contact">
+      <div class="page-header">
+        <div class="container">
+          <h1>Get in Touch</h1>
+          <p>We'd love to hear from you</p>
+        </div>
+      </div>
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h3>Visit Our Atelier</h3>
+          <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><p>14 Rue de la Paix, Paris, France</p></div></div>
+          <div class="info-item"><i class="fas fa-phone"></i><div><strong>Phone</strong><p>+33 1 42 60 00 00</p></div></div>
+          <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><p>hello@lumierejewels.com</p></div></div>
+          <div class="info-item"><i class="fas fa-clock"></i><div><strong>Hours</strong><p>Mon – Sat: 10am – 7pm<br/>Sunday: By appointment</p></div></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send Us a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" name="firstName" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" name="lastName" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" name="subject" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== WISHLIST PAGE ===== -->
+    <section class="page" id="page-wishlist">
+      <div class="page-header"><div class="container"><h1>Your Wishlist</h1><p>Pieces you're dreaming of</p></div></div>
+      <div class="container">
+        <div class="product-grid" id="wishlistGrid"></div>
+        <div class="empty-state" id="wishlistEmpty" style="display:none;">
+          <i class="far fa-heart"></i>
+          <h3>Your wishlist is empty</h3>
+          <p>Save your favourite pieces to come back to them later.</p>
+          <a href="#shop" class="btn btn-primary" data-route="shop">Start Shopping</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CART PAGE ===== -->
+    <section class="page" id="page-cart">
+      <div class="page-header"><div class="container"><h1>Shopping Bag</h1><p>Review your items before checkout</p></div></div>
+      <div class="container cart-layout">
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-summary" id="cartSummary">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span id="cartShipping">Calculated at checkout</span></div>
+          <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+          <a href="#checkout" class="btn btn-primary btn-block" data-route="checkout">Proceed to Checkout</a>
+          <a href="#shop" class="btn-link" data-route="shop"><i class="fas fa-arrow-left"></i> Continue Shopping</a>
+        </div>
+        <div class="empty-state" id="cartEmpty" style="display:none;">
+          <i class="fas fa-shopping-bag"></i>
+          <h3>Your bag is empty</h3>
+          <p>Discover something beautiful to add.</p>
+          <a href="#shop" class="btn btn-primary" data-route="shop">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHECKOUT PAGE ===== -->
+    <section class="page" id="page-checkout">
+      <div class="page-header"><div class="container"><h1>Checkout</h1><p>Almost there — just a few more steps</p></div></div>
+      <div class="container checkout-layout">
+        <form class="checkout-form" id="checkoutForm">
+          <div class="checkout-section">
+            <h3>Contact Information</h3>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" required />
+            </div>
+          </div>
+          <div class="checkout-section">
+            <h3>Shipping Address</h3>
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" name="firstName" required/></div>
+              <div class="form-group"><label>Last Name</label><input type="text" name="lastName" required/></div>
+            </div>
+            <div class="form-group"><label>Address</label><input type="text" name="address" required/></div>
+            <div class="form-row">
+              <div class="form-group"><label>City</label><input type="text" name="city" required/></div>
+              <div class="form-group"><label>Postal Code</label><input type="text" name="postal" required/></div>
+            </div>
+            <div class="form-group"><label>Country</label>
+              <select name="country" required>
+                <option value="">Select country</option>
+                <option>United States</option><option>United Kingdom</option><option>France</option>
+                <option>Germany</option><option>Canada</option><option>Australia</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="checkout-section">
+            <h3>Payment</h3>
+            <div class="form-group"><label>Card Number</label><input type="text" name="card" placeholder="1234 5678 9012 3456" required/></div>
+            <div class="form-row">
+              <div class="form-group"><label>Expiry</label><input type="text" name="expiry" placeholder="MM/YY" required/></div>
+              <div class="form-group"><label>CVV</label><input type="text" name="cvv" placeholder="123" required/></div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+        </form>
+        <div class="checkout-summary">
+          <h3>Your Order</h3>
+          <div class="checkout-items" id="checkoutItems"></div>
+          <div class="summary-row"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+          <div class="summary-row total"><span>Total</span><span id="checkoutTotal">$0.00</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACCOUNT PAGE ===== -->
+    <section class="page" id="page-account">
+      <div class="page-header"><div class="container"><h1>My Account</h1><p>Welcome back</p></div></div>
+      <div class="container account-layout">
+        <div class="account-card">
+          <h3>Sign In</h3>
+          <form id="loginForm">
+            <div class="form-group"><label>Email</label><input type="email" required/></div>
+            <div class="form-group"><label>Password</label><input type="password" required/></div>
+            <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+          </form>
+          <p class="account-switch">Don't have an account? <a href="#" id="showRegister">Create one</a></p>
+        </div>
+        <div class="account-card" id="registerCard" style="display:none;">
+          <h3>Create Account</h3>
+          <form id="registerForm">
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" required/></div>
+              <div class="form-group"><label>Last Name</label><input type="text" required/></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" required/></div>
+            <div class="form-group"><label>Password</label><input type="password" required/></div>
+            <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span class="logo-text">Lumière</span>
+          <span class="logo-sub">JEWELS</span>
+        </div>
+        <p>Handcrafted luxury jewellery made with ethically sourced diamonds and 18K gold — designed to be cherished for generations.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-route="shop" data-filter="rings">Rings</a></li>
+          <li><a href="#shop" data-route="shop" data-filter="necklaces">Necklaces</a></li>
+          <li><a href="#shop" data-route="shop" data-filter="earrings">Earrings</a></li>
+          <li><a href="#shop" data-route="shop" data-filter="bracelets">Bracelets</a></li>
+          <li><a href="#shop" data-route="shop" data-filter="pendants">Pendants</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#contact" data-route="contact">Contact Us</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Care Instructions</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#about" data-route="about">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Craftsmanship</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Lumière Jewels. All rights reserved.</p>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-amex"></i><i class="fab fa-cc-paypal"></i><i class="fab fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== QUICK VIEW MODAL ========== -->
+  <div class="modal" id="quickViewModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content quick-view" id="quickViewContent"></div>
+  </div>
+
+  <!-- ========== TOAST ========== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
